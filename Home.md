@@ -1,4 +1,4 @@
-# team and title details
+# Team and Title Details
 this is my pass task 3.1 battleship design
 ***
 
@@ -18,7 +18,9 @@ this is my pass task 3.1 battleship design
 
 ***
 
-# Assests
+# Assets
+## Images
 
+## Sounds
 
 ***
