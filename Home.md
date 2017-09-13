@@ -16,7 +16,7 @@
 ***
 
 ## Title of the Game: 
-Battleship
+**Battleship**
 
 # Overview of the gameplay
 
