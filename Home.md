@@ -1,5 +1,4 @@
 # Team and Title Details
-this is my pass task 3.1 battleship design
 ***
 ## Team Members
 **Name:** Jackson Jong Zhi Sen
@@ -16,7 +15,8 @@ this is my pass task 3.1 battleship design
 
 ***
 
-**Title of the Game:** Battleship
+## Title of the Game: 
+Battleship
 
 # Overview of the gameplay
 
