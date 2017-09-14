@@ -52,6 +52,7 @@ Quit: Exit the game
 The gameplay is happening in this screen. 
 
 At the Left panel:
+
 Player Score: Default score is 1000, every hit will help the player gain 10 score, if destroy a ship gain 100 score, else 
 if the player miss shot, it will minus 10 score.
 
@@ -62,9 +63,11 @@ AI Difficulty: Display the current AI difficulty
 Player game board: It represents the player's board, every AI turn it will display where the AI hit and show the player's ship get destroyed or not.
 
 At Mid Panel:
+
 Enemy game board: Which represent AI's game board and where you place your move at.
 
 At Right Panel:
+
 Legend: Display what kind of image is representing "Hit" or "Miss"
 
 Instruction: A basic instruction to lead how to play this game
@@ -74,7 +77,7 @@ Instruction: A basic instruction to lead how to play this game
 The screen shows the previous player's record and who are the highest score holder
 
 
-![](wiki/setup.jpg)
+![](wiki/Setup.jpg)
 The screen allows the player can do some configuration
 
 
