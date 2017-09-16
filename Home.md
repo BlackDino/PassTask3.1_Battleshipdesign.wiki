@@ -84,11 +84,31 @@ The screen allows the player can do some configuration
 ***
 
 # Gameplay
+## Game Mechanics
+The game starts of with a board with 5 different types of ships with different sizes:
+* Carrier ship that takes up five holes
+* Battleship that takes up four holes
+* Cruise ship that takes up three holes
+* Submarine that takes up three holes
+* Destroyer ship that takes up two holes
+Each player are to position their ship in the board according to their own will
+
+Each players are to take turns guessing a location to fire to attack an enemy ship. The location is called by calling out the row and column of the board. Given that the location does not have any ships or part of the ship, the opponent will be notified with a miss, otherwise a hit will be notified.
+
+Each players are to record their guesses using a white marker which will be used for miss location, while red markers will be used to mark hit location for each players board. 
+
+The goal of the game is to see who sinks the entire fleet of ships first will win the game.
+
+## Game Rules
+Ships are to be placed horizontally or vertically only, diagonal or across grid space are not allowed. Furthermore, over the game board or hanging off the board is not allowed.
+
+Once the game is started both players are not allowed to move or relocate their positioned ships.
 
 ***
 
 # Assets
 ## Images
+
 
 ## Sounds
 
