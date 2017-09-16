@@ -85,14 +85,16 @@ The screen allows the player can do some configuration
 
 # Gameplay
 ## Game Mechanics
-The game starts of with a board with 5 different types of ships with different sizes:
-* Carrier ship that takes up five holes (may be presented as a blue image)
-* Battleship that takes up four holes (may be presented as a yellow image)
-* Cruise ship that takes up three holes (may be presented as a green image)
-* Submarine that takes up three holes (may be presented as a purple image)
-* Destroyer ship that takes up two holes (may be presented as a orange image)
+The game starts of with a 10 x 10 grid board with alphabets and numbers as columns and rows for players to identify the board locations
 
-Each player are to position their ship in the board according to their own will
+There 5 different types of ships, each with different sizes, one of each is allowed as shown below:
+* Carrier ship that takes up five space (may be presented as a blue image)
+* Battleship that takes up four space (may be presented as a yellow image)
+* Cruise ship that takes up three space (may be presented as a green image)
+* Submarine that takes up three space (may be presented as a purple image)
+* Destroyer ship that takes up two space (may be presented as a orange image)
+
+Each player are to position each type of ship in the board according to their own will.
 
 Each players are to take turns guessing a location to fire to attack an enemy ship. The location is called by calling out the row and column of the board. Given that the location does not have any ships or part of the ship, the opponent will be notified with a miss (water splash sound), otherwise a hit will be notified (metal clashing sound).
 
@@ -102,6 +104,17 @@ The goal of the game is to see who sinks the entire fleet of ships first will wi
 
 ## Game Rules
 Ships are to be placed horizontally or vertically only, diagonal or across grid space are not allowed. Furthermore, over the game board or hanging off the board is not allowed (grey colour ships will be used when an illegal move is made).
+
+Only one of each type of ship is allowed:
+* Carrier ship, five space
+* Battleship, four space
+* Cruise ship, three space
+* Submarine, three space
+* Destroyer, two space
+
+The types and sizes of ships could not be altered, all ships must be placed in the board before the game starts (e.g. 5 types of ships must be present on board before game starts).
+
+Players can only guess once per turn, skipping turns is not permitted.
 
 Once the game is started both players are NOT allowed to move or relocate their positioned ships.
 
