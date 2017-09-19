@@ -70,7 +70,7 @@ At Right Panel:
 
 Legend: Display what kind of image is representing "Hit" or "Miss"
 
-Instruction: A basic instruction to lead how to play this game
+Instruction: A basic instruction on how to play this game
 
 
 ![](wiki/score.jpg)
